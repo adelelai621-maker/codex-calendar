@@ -8,8 +8,18 @@ X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
+UID:codex-reset-2131494304573215049@calendar
+DTSTAMP:20261212T110541Z
+DTSTART:20261212T040000Z
+DTEND:20261212T050000Z
+SUMMARY:Codex 全局重置（已完成）
+DESCRIPTION:状态：已完成\n置信度：99%\n数据来源：Did Codex Reset / CodexRunway\nFun fact\, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact\, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.
+URL:https://x.com/thsottiaux/status/2131494304573215049
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:codex-reset-2127987172976529572@calendar
-DTSTAMP:20261211T205231Z
+DTSTAMP:20261212T110541Z
 DTSTART:20261202T080000Z
 DTEND:20261203T080000Z
 SUMMARY:Codex 全局重置（已完成）
@@ -19,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2127647342405054646@calendar
-DTSTAMP:20261211T205231Z
+DTSTAMP:20261212T110541Z
 DTSTART:20261202T000000Z
 DTEND:20261202T010000Z
 SUMMARY:Codex 全局重置（已完成）
@@ -29,7 +39,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2125784147889393806@calendar
-DTSTAMP:20261211T205231Z
+DTSTAMP:20261212T110541Z
 DTSTART:20261125T080000Z
 DTEND:20261126T080000Z
 SUMMARY:Codex Banked 重置（已完成）
@@ -39,32 +49,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2125299248782778588@calendar
-DTSTAMP:20261211T205231Z
+DTSTAMP:20261212T110541Z
 DTSTART:20261124T080000Z
 DTEND:20261125T080000Z
 SUMMARY:Codex Banked 重置（已完成）
 DESCRIPTION:状态：已完成\n置信度：92%\n数据来源：Did Codex Reset / CodexRunway\nTo all the ChatGPT Business teams out there. We have two small things for you\, a banked reset and fast mode at no extra charge through Dec 31. Have fun!
 URL:https://x.com/thsottiaux/status/2125299248782778588
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:codex-reset-2120999993079451919@calendar
-DTSTAMP:20261211T205231Z
-DTSTART:20261112T080000Z
-DTEND:20261113T080000Z
-SUMMARY:Codex Banked 重置（已完成）
-DESCRIPTION:状态：已完成\n置信度：98%\n数据来源：Did Codex Reset / CodexRunway\nWe shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!
-URL:https://x.com/thsottiaux/status/2120999993079451919
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:codex-reset-2120410480204525936@calendar
-DTSTAMP:20261211T205231Z
-DTSTART:20261112T080000Z
-DTEND:20261113T080000Z
-SUMMARY:Codex Banked 重置（已完成）
-DESCRIPTION:状态：已完成\n置信度：80%\n数据来源：Did Codex Reset / CodexRunway\nThursday is feeling codexy to me. Perhaps also a good time for a banked reset.
-URL:https://x.com/thsottiaux/status/2120410480204525936
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
