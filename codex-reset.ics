@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:codex-reset-2134162240869916889@calendar
-DTSTAMP:20261225T030610Z
+DTSTAMP:20261225T103114Z
 DTSTART:20261220T000000Z
 DTEND:20261220T010000Z
 SUMMARY:Codex 全局重置（已完成）
@@ -19,7 +19,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2131494304573215049@calendar
-DTSTAMP:20261225T030610Z
+DTSTAMP:20261225T103114Z
 DTSTART:20261212T040000Z
 DTEND:20261212T050000Z
 SUMMARY:Codex 全局重置（已完成）
@@ -29,7 +29,7 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2127987172976529572@calendar
-DTSTAMP:20261225T030610Z
+DTSTAMP:20261225T103114Z
 DTSTART:20261202T080000Z
 DTEND:20261203T080000Z
 SUMMARY:Codex 全局重置（已完成）
@@ -39,22 +39,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:codex-reset-2127647342405054646@calendar
-DTSTAMP:20261225T030610Z
+DTSTAMP:20261225T103114Z
 DTSTART:20261202T000000Z
 DTEND:20261202T010000Z
 SUMMARY:Codex 全局重置（已完成）
 DESCRIPTION:状态：已完成\n置信度：99%\n数据来源：Did Codex Reset / CodexRunway\nGlobal reset tomorrow around 4pm PST. We're so back
 URL:https://x.com/thsottiaux/status/2127647342405054646
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:codex-reset-2125784147889393806@calendar
-DTSTAMP:20261225T030610Z
-DTSTART:20261125T080000Z
-DTEND:20261126T080000Z
-SUMMARY:Codex Banked 重置（已完成）
-DESCRIPTION:状态：已完成\n置信度：99%\n数据来源：Did Codex Reset / CodexRunway\nWe made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now\, so the same work will use more of your plan’s usage allowance. Comparing to last week\, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected\, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake\, we’ll be adding one banked reset for everyone on Go\, Plus\, Pro\, and Business.
-URL:https://x.com/thsottiaux/status/2125784147889393806
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
